@@ -1,0 +1,35 @@
+# Java编译文件
+*.class
+
+# 日志文件
+*.log
+
+# Maven
+target/dependency/
+target/classes/
+target/test-classes/
+target/maven-status/
+target/maven-archiver/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.swp
+*~
+
+# 数据集文件（太大不上传）
+dataset/
+
+# 其他临时文件
+*_raw.txt
